@@ -1,0 +1,110 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  /* soft gradient background */
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+}
+
+/* container */
+.container {
+  width: 320px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 10px;
+
+  background: #ffffff;
+  border: 1px solid #ccc;
+
+  /* soft shadow */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  /* fade animation */
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* input */
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #5a67d8;
+  box-shadow: 0 0 5px rgba(90,103,216,0.5);
+}
+
+/* buttons */
+button {
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* list */
+li {
+  list-style: none;
+  padding: 10px;
+  margin: 5px 0;
+
+  border-radius: 5px;
+  background: #f7f7f7;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #eef2ff;
+}
+
+/* completed task */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* empty message */
+#emptyMsg {
+  color: #777;
+  font-size: 14px;
+}
+
+/* animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
